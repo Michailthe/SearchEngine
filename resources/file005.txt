@@ -1,0 +1,10 @@
+A search engine is a software system designed to search for information on the World Wide Web.
+The search results are generally presented in a line of results, often referred to as search engine results pages.
+Search engine algorithm determines the relevance of web pages to a given search query.
+Modern search engines use complex algorithms that consider hundreds of ranking factors.
+Some words about how search engines work: they crawl web pages, build an index, and rank results.
+The inverted index is a fundamental data structure used by search engines to quickly retrieve documents.
+Search engine optimization (SEO) is the practice of increasing the quality and quantity of website traffic.
+Popular search engines include Google, Bing, Yahoo, and DuckDuckGo, each with their own algorithms.
+The ranking algorithm typically considers factors like keyword frequency, page authority, and user engagement.
+Search engines constantly update their algorithms to provide better and more relevant results to users.
